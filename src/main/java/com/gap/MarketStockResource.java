@@ -1,5 +1,13 @@
 package com.gap;
 
+/**
+ * REST resource exposing the market‑stock chatbot service.
+ *
+ * <p>The resource delegates all chat interactions to {@link MarketStockAssistant}.
+ * It accepts plain text messages and returns plain text responses, suitable for
+ * lightweight clients such as web or mobile front‑ends.
+ */
+
 import jakarta.inject.Inject;
 import jakarta.ws.rs.Consumes;
 import jakarta.ws.rs.POST;
