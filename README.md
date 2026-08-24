@@ -1,3 +1,5 @@
+> 📖 **Read the full article on Medium:** [From Concept to Practice: Building Your First AI Chatbot with Java, Quarkus, and Ollama](https://medium.com/@gpfaltz/from-concept-to-practice-building-your-first-ai-chatbot-with-java-quarkus-and-ollama-d91969088cd2)
+
 # first-ai-chatbot
 
 This project uses Quarkus, the Supersonic Subatomic Java Framework.
