@@ -1,0 +1,91 @@
+CNPJ_CIA;DT_REFER;VERSAO;DENOM_CIA;CD_CVM;GRUPO_DFP;MOEDA;ESCALA_MOEDA;ORDEM_EXERC;DT_FIM_EXERC;CD_CONTA;DS_CONTA;VL_CONTA;ST_CONTA_FIXA
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;PENÚLTIMO;2024-12-31;2;Passivo Total;0.0000000000;S
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;ÚLTIMO;2025-12-31;2;Passivo Total;1865604850.0000000000;S
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;PENÚLTIMO;2024-12-31;2.01;Passivos Financeiros Avaliados ao Valor Justo através do Resultado;0.0000000000;S
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;ÚLTIMO;2025-12-31;2.01;Passivos Financeiros Avaliados ao Valor Justo através do Resultado;17312624.0000000000;S
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;PENÚLTIMO;2024-12-31;2.01.01;Instrumentos Financeiros Derivativos;0.0000000000;N
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;ÚLTIMO;2025-12-31;2.01.01;Instrumentos Financeiros Derivativos;17312624.0000000000;N
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;PENÚLTIMO;2024-12-31;2.02;Passivos Financeiros ao Custo Amortizado;0.0000000000;S
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;ÚLTIMO;2025-12-31;2.02;Passivos Financeiros ao Custo Amortizado;1622713137.0000000000;S
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;PENÚLTIMO;2024-12-31;2.02.01;Depósitos;0.0000000000;S
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;ÚLTIMO;2025-12-31;2.02.01;Depósitos;707045070.0000000000;S
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;PENÚLTIMO;2024-12-31;2.02.01.01;Recursos de Instituições Financeiras;0.0000000000;N
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;ÚLTIMO;2025-12-31;2.02.01.01;Recursos de Instituições Financeiras;12296648.0000000000;N
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;PENÚLTIMO;2024-12-31;2.02.01.02;Recursos de Clientes;0.0000000000;N
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;ÚLTIMO;2025-12-31;2.02.01.02;Recursos de Clientes;694748422.0000000000;N
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;PENÚLTIMO;2024-12-31;2.02.02;Captações no Mercado Aberto;0.0000000000;S
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;ÚLTIMO;2025-12-31;2.02.02;Captações no Mercado Aberto;399493731.0000000000;S
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;PENÚLTIMO;2024-12-31;2.02.02.01;Recursos de Instituições Financeiras;0.0000000000;N
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;ÚLTIMO;2025-12-31;2.02.02.01;Recursos de Instituições Financeiras;399493731.0000000000;N
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;PENÚLTIMO;2024-12-31;2.02.03;Recursos Mercado Interfinanceiro;0.0000000000;S
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;ÚLTIMO;2025-12-31;2.02.03;Recursos Mercado Interfinanceiro;68615125.0000000000;S
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;PENÚLTIMO;2024-12-31;2.02.03.01;Recursos de Instituições Financeiras;0.0000000000;N
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;ÚLTIMO;2025-12-31;2.02.03.01;Recursos de Instituições Financeiras;68615125.0000000000;N
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;PENÚLTIMO;2024-12-31;2.02.04;Outras Captações;0.0000000000;S
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;ÚLTIMO;2025-12-31;2.02.04;Outras Captações;447559211.0000000000;S
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;PENÚLTIMO;2024-12-31;2.02.04.01;Recursos de Emissão de Títulos;0.0000000000;N
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;ÚLTIMO;2025-12-31;2.02.04.01;Recursos de Emissão de Títulos;324689775.0000000000;N
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;PENÚLTIMO;2024-12-31;2.02.04.02;Dívidas Subordinadas;0.0000000000;N
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;ÚLTIMO;2025-12-31;2.02.04.02;Dívidas Subordinadas;54714526.0000000000;N
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;PENÚLTIMO;2024-12-31;2.02.04.03;Outros Passivos Financeirios;0.0000000000;N
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;ÚLTIMO;2025-12-31;2.02.04.03;Outros Passivos Financeirios;68154910.0000000000;N
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;PENÚLTIMO;2024-12-31;2.03;Provisões;0.0000000000;S
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;ÚLTIMO;2025-12-31;2.03;Provisões;24479438.0000000000;S
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;PENÚLTIMO;2024-12-31;2.03.01;Outras Provisões;0.0000000000;N
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;ÚLTIMO;2025-12-31;2.03.01;Outras Provisões;24479438.0000000000;N
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;PENÚLTIMO;2024-12-31;2.04;Passivos Fiscais;0.0000000000;S
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;ÚLTIMO;2025-12-31;2.04;Passivos Fiscais;639314.0000000000;S
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;PENÚLTIMO;2024-12-31;2.05;Outros Passivos;0.0000000000;S
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;ÚLTIMO;2025-12-31;2.05;Outros Passivos;28221298.0000000000;S
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;PENÚLTIMO;2024-12-31;2.06;Passivos sobre Ativos Não Correntes a Venda e Descontinuados;0.0000000000;S
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;ÚLTIMO;2025-12-31;2.06;Passivos sobre Ativos Não Correntes a Venda e Descontinuados;0.0000000000;S
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;PENÚLTIMO;2024-12-31;2.06.01;Passivos sobre Ativos Não Correntes a Venda;0.0000000000;S
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;ÚLTIMO;2025-12-31;2.06.01;Passivos sobre Ativos Não Correntes a Venda;0.0000000000;S
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;PENÚLTIMO;2024-12-31;2.06.02;Passivos sobre Ativos de Operações Descontinuadas;0.0000000000;S
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;ÚLTIMO;2025-12-31;2.06.02;Passivos sobre Ativos de Operações Descontinuadas;0.0000000000;S
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;PENÚLTIMO;2024-12-31;2.07;Patrimônio Líquido;0.0000000000;S
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;ÚLTIMO;2025-12-31;2.07;Patrimônio Líquido;172239039.0000000000;S
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;PENÚLTIMO;2024-12-31;2.07.01;Capital Social Realizado;0.0000000000;S
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;ÚLTIMO;2025-12-31;2.07.01;Capital Social Realizado;87100000.0000000000;S
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;PENÚLTIMO;2024-12-31;2.07.02;Reservas de Capital;0.0000000000;S
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;ÚLTIMO;2025-12-31;2.07.02;Reservas de Capital;11441.0000000000;S
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;PENÚLTIMO;2024-12-31;2.07.02.01;Ágio na Emissão de Ações;0.0000000000;S
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;ÚLTIMO;2025-12-31;2.07.02.01;Ágio na Emissão de Ações;11441.0000000000;S
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;PENÚLTIMO;2024-12-31;2.07.02.02;Reserva Especial de Ágio na Incorporação;0.0000000000;S
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;ÚLTIMO;2025-12-31;2.07.02.02;Reserva Especial de Ágio na Incorporação;0.0000000000;S
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;PENÚLTIMO;2024-12-31;2.07.02.03;Alienação de Bônus de Subscrição;0.0000000000;S
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;ÚLTIMO;2025-12-31;2.07.02.03;Alienação de Bônus de Subscrição;0.0000000000;S
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;PENÚLTIMO;2024-12-31;2.07.02.04;Opções Outorgadas;0.0000000000;S
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;ÚLTIMO;2025-12-31;2.07.02.04;Opções Outorgadas;0.0000000000;S
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;PENÚLTIMO;2024-12-31;2.07.02.05;Ações em Tesouraria;0.0000000000;S
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;ÚLTIMO;2025-12-31;2.07.02.05;Ações em Tesouraria;0.0000000000;S
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;PENÚLTIMO;2024-12-31;2.07.03;Reservas de Reavaliação;0.0000000000;S
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;ÚLTIMO;2025-12-31;2.07.03;Reservas de Reavaliação;0.0000000000;S
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;PENÚLTIMO;2024-12-31;2.07.04;Reservas de Lucros;0.0000000000;S
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;ÚLTIMO;2025-12-31;2.07.04;Reservas de Lucros;90896262.0000000000;S
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;PENÚLTIMO;2024-12-31;2.07.04.01;Reserva Legal;0.0000000000;S
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;ÚLTIMO;2025-12-31;2.07.04.01;Reserva Legal;15356673.0000000000;S
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;PENÚLTIMO;2024-12-31;2.07.04.02;Reserva Estatutária;0.0000000000;S
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;ÚLTIMO;2025-12-31;2.07.04.02;Reserva Estatutária;75708214.0000000000;S
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;PENÚLTIMO;2024-12-31;2.07.04.03;Reserva para Contingências;0.0000000000;S
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;ÚLTIMO;2025-12-31;2.07.04.03;Reserva para Contingências;0.0000000000;S
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;PENÚLTIMO;2024-12-31;2.07.04.04;Reserva de Lucros a Realizar;0.0000000000;S
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;ÚLTIMO;2025-12-31;2.07.04.04;Reserva de Lucros a Realizar;0.0000000000;S
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;PENÚLTIMO;2024-12-31;2.07.04.05;Reserva de Retenção de Lucros;0.0000000000;S
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;ÚLTIMO;2025-12-31;2.07.04.05;Reserva de Retenção de Lucros;0.0000000000;S
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;PENÚLTIMO;2024-12-31;2.07.04.06;Reserva Especial para Dividendos Não Distribuídos;0.0000000000;S
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;ÚLTIMO;2025-12-31;2.07.04.06;Reserva Especial para Dividendos Não Distribuídos;0.0000000000;S
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;PENÚLTIMO;2024-12-31;2.07.04.07;Reserva de Incentivos Fiscais;0.0000000000;S
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;ÚLTIMO;2025-12-31;2.07.04.07;Reserva de Incentivos Fiscais;0.0000000000;S
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;PENÚLTIMO;2024-12-31;2.07.04.08;Dividendo Adicional Proposto;0.0000000000;S
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;ÚLTIMO;2025-12-31;2.07.04.08;Dividendo Adicional Proposto;0.0000000000;S
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;PENÚLTIMO;2024-12-31;2.07.04.09;Ações em Tesouraria;0.0000000000;S
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;ÚLTIMO;2025-12-31;2.07.04.09;Ações em Tesouraria;-168625.0000000000;S
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;PENÚLTIMO;2024-12-31;2.07.05;Lucros/Prejuízos Acumulados;0.0000000000;S
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;ÚLTIMO;2025-12-31;2.07.05;Lucros/Prejuízos Acumulados;0.0000000000;S
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;PENÚLTIMO;2024-12-31;2.07.06;Ajustes de Avaliação Patrimonial;0.0000000000;S
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;ÚLTIMO;2025-12-31;2.07.06;Ajustes de Avaliação Patrimonial;0.0000000000;S
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;PENÚLTIMO;2024-12-31;2.07.07;Ajustes Acumulados de Conversão;0.0000000000;S
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;ÚLTIMO;2025-12-31;2.07.07;Ajustes Acumulados de Conversão;0.0000000000;S
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;PENÚLTIMO;2024-12-31;2.07.08;Outros Resultados Abrangentes;0.0000000000;S
+60.746.948/0001-12;2025-12-31;2;BCO BRADESCO S.A.;000906;DF Individual - Balanço Patrimonial Passivo;REAL;MIL;ÚLTIMO;2025-12-31;2.07.08;Outros Resultados Abrangentes;-5768664.0000000000;S
